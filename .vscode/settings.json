@@ -1,0 +1,7 @@
+{
+  "python.analysis.extraPaths": ["../../../", "../../../gsuid_core"],
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  }
+}

@@ -1,0 +1,11 @@
+[project]
+name = "xiaoan-menu"
+version = "1.0.0"
+description = "小岸功能菜单：把各插件注册的帮助入口汇总成一张分类总菜单"
+authors = [{ name = "小岸" }]
+requires-python = ">=3.11,<4.0"
+dependencies = []
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"

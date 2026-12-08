@@ -1,0 +1,332 @@
+{
+  "categories": [
+    {
+      "key": "games",
+      "name": "游戏功能",
+      "desc": "鸣潮 · 战双 · 原神 · 星铁 · 绝区零 · 方舟 · 蔚蓝档案 等"
+    },
+    {
+      "key": "ai_tools",
+      "name": "AI 与实用工具",
+      "desc": "AI 绘图 · 日报总结 · 看板解析 · 授权管理"
+    },
+    {
+      "key": "fun",
+      "name": "娱乐与互动",
+      "desc": "点歌 · 表情包 · 抽卡占卜 · 群聊互动"
+    },
+    {
+      "key": "other",
+      "name": "其他功能",
+      "desc": "自动收录的未分类插件入口"
+    }
+  ],
+  "plugins": {
+    "XutheringWavesUID": {
+      "plugin": "XutheringWavesUID",
+      "category": "games",
+      "name": "ww帮助",
+      "desc": "鸣潮 · 面板/抽卡/签到/攻略"
+    },
+    "RoverSignUID": {
+      "plugin": "RoverSign",
+      "category": "games",
+      "name": "ww签到帮助",
+      "desc": "鸣潮/战双/库街区签到"
+    },
+    "WWUID-TE": {
+      "plugin": "TodayEcho",
+      "category": "games",
+      "name": "ww梭哈帮助",
+      "desc": "鸣潮 · 声骸强化模拟(梭哈)"
+    },
+    "ScoreEcho": {
+      "plugin": "ScoreEcho",
+      "category": "games",
+      "name": "ww分析帮助",
+      "desc": "鸣潮 · 声骸OCR识别评分"
+    },
+    "XWUIDCollection": {
+      "plugin": "XWUIDCollection",
+      "category": "games",
+      "name": "wwc帮助",
+      "desc": "鸣潮 · 高考/宾果/Tappo合集"
+    },
+    "WuwaTappoUID": {
+      "plugin": "WuwaTappoUID",
+      "category": "games",
+      "name": "wt帮助",
+      "desc": "鸣潮 · Tappo桌宠/开箱/图鉴"
+    },
+    "PGRUID": {
+      "plugin": "PGRUID",
+      "category": "games",
+      "name": "pgr帮助",
+      "desc": "战双 · 面板/抽卡/签到/攻略"
+    },
+    "PGRGachaSim": {
+      "plugin": "PGRGachaSim",
+      "category": "games",
+      "name": "pgr模拟抽卡帮助",
+      "desc": "战双 · 模拟抽卡/概率展示"
+    },
+    "GenshinUID": {
+      "plugin": "GenshinUID",
+      "category": "games",
+      "name": "gs帮助",
+      "desc": "原神 · 面板/抽卡/深渊/图鉴"
+    },
+    "StarRailUID": {
+      "plugin": "StarRailUID",
+      "category": "games",
+      "name": "sr帮助",
+      "desc": "星铁 · 面板/抽卡/深渊/宇宙"
+    },
+    "ZZZeroUID": {
+      "plugin": "ZZZeroUID",
+      "category": "games",
+      "name": "zzz帮助",
+      "desc": "绝区零 · 面板/抽卡/角色图鉴"
+    },
+    "BlueArchiveUID": {
+      "plugin": "BlueArchiveUID",
+      "category": "games",
+      "name": "ba帮助",
+      "desc": "蔚蓝档案 · 图鉴/攻略/抽卡"
+    },
+    "ArkUID": {
+      "plugin": "ArkUID",
+      "category": "games",
+      "name": "fz帮助",
+      "desc": "明日方舟 · 抽卡/干员/肉鸽"
+    },
+    "CalabiyauUID": {
+      "plugin": "CalabiyauUID",
+      "category": "games",
+      "name": "kq帮助",
+      "desc": "卡拉彼丘 · 战绩/排行/签到"
+    },
+    "AliceUID": {
+      "plugin": "AliceUID",
+      "category": "games",
+      "name": "nk帮助",
+      "desc": "妮姬 · 绑定/练度/角色图鉴"
+    },
+    "NTEUID": {
+      "plugin": "NTEUID",
+      "category": "games",
+      "name": "nte帮助",
+      "desc": "异环 · 面板/抽卡/角色图鉴"
+    },
+    "DNAUID": {
+      "plugin": "DNAUID",
+      "category": "games",
+      "name": "dna帮助",
+      "desc": "二重螺旋 · 面板/角色图鉴"
+    },
+    "EndUID": {
+      "plugin": "EndUID",
+      "category": "games",
+      "name": "end帮助",
+      "desc": "终末地 · 面板/抽卡/基建"
+    },
+    "Rocom": {
+      "plugin": "RocomUID",
+      "category": "games",
+      "name": "rc帮助",
+      "desc": "洛克王国 · 面板/精灵图鉴"
+    },
+    "LanYuanUID": {
+      "plugin": "LanYuanUID",
+      "category": "games",
+      "name": "ly帮助",
+      "desc": "蓝色星原 · 角色/奇波图鉴"
+    },
+    "MinecraftQueqiao": {
+      "plugin": "MinecraftQueqiao",
+      "category": "games",
+      "name": "mc帮助",
+      "desc": "Minecraft · 鹊桥群服互联"
+    },
+    "GPTDraw": {
+      "plugin": "GPTDraw",
+      "category": "ai_tools",
+      "name": "gpt帮助",
+      "desc": "GPT 生图 / 模型列表",
+      "icon": "icons/gpt.png"
+    },
+    "NovelAI": {
+      "plugin": "NovelAI",
+      "category": "ai_tools",
+      "name": "nai帮助",
+      "desc": "NovelAI 绘图 / 画师串",
+      "icon": "icons/nai.png"
+    },
+    "XWDraw": {
+      "plugin": "XWDraw",
+      "category": "ai_tools",
+      "name": "绘图帮助",
+      "desc": "AI 绘图 / 重绘 / 预设"
+    },
+    "NAICallStats": {
+      "plugin": "NAICallStats",
+      "category": "ai_tools",
+      "name": "nai调用帮助",
+      "desc": "NAI 调用次数 / 用户排行"
+    },
+    "NewAPI": {
+      "plugin": "NewAPI",
+      "category": "ai_tools",
+      "name": "newapi帮助",
+      "desc": "额度 / 消耗 / 调用看板"
+    },
+    "AiTokenRouter": {
+      "plugin": "AiTokenRouter",
+      "category": "ai_tools",
+      "name": "core令牌帮助",
+      "desc": "bot 令牌计费 / 群授权"
+    },
+    "小岸日报": {
+      "plugin": "XiaoAnDaily",
+      "category": "ai_tools",
+      "name": "日报帮助",
+      "desc": "每日小岸日报 / AI 热点搜索",
+      "icon": "icons/daily.png"
+    },
+    "DailyAnalyisis": {
+      "plugin": "DailyAnalyisis",
+      "category": "ai_tools",
+      "name": "day帮助",
+      "desc": "群聊日常分析 / 总结"
+    },
+    "SpeechStatsGlass": {
+      "plugin": "SpeechStatsGlass",
+      "category": "ai_tools",
+      "name": "发言榜帮助",
+      "desc": "群聊发言榜单 / 统计排行"
+    },
+    "ParserUID": {
+      "plugin": "ParserUID",
+      "category": "ai_tools",
+      "name": "psr帮助",
+      "desc": "多平台链接聚合解析"
+    },
+    "XiaoAnBilling": {
+      "plugin": "XiaoAnBilling",
+      "category": "ai_tools",
+      "name": "小岸帮助",
+      "desc": "付费授权 / 领养续费"
+    },
+    "ShareMusic": {
+      "plugin": "ShareMusic",
+      "category": "fun",
+      "name": "音乐帮助",
+      "desc": "点歌 / 搜歌 / 歌词卡"
+    },
+    "core_plugin_memes": {
+      "plugin": "core_plugin_memes",
+      "category": "fun",
+      "name": "mm帮助",
+      "desc": "表情包制作 / 搜索"
+    },
+    "PokeEmoji": {
+      "plugin": "PokeEmoji",
+      "category": "fun",
+      "name": "ww表情包帮助",
+      "desc": "戳一戳随机表情包"
+    },
+    "KuroCos": {
+      "plugin": "gs_kuro_cos",
+      "category": "fun",
+      "name": "ys帮助 / ww帮助",
+      "desc": "COS / 同人图搬运"
+    },
+    "TodayWaifu": {
+      "plugin": "TodayWaifu",
+      "category": "fun",
+      "name": "今日老婆帮助",
+      "desc": "今日老婆抽取 / 换老婆"
+    },
+    "BiliTarot": {
+      "plugin": "BiliTarot",
+      "category": "fun",
+      "name": "塔罗牌帮助",
+      "desc": "塔罗牌抽取 / 正逆位解读"
+    },
+    "SayuStock": {
+      "plugin": "SayuStock",
+      "category": "fun",
+      "name": "",
+      "suffix": "股票帮助",
+      "desc": "模拟炒股 / 持仓 / 排行"
+    },
+    "MuteGame": {
+      "plugin": "MuteGame",
+      "category": "fun",
+      "name": "自爆帮助",
+      "desc": "群禁言小游戏（自爆）"
+    },
+    "RollPig": {
+      "plugin": "RollPig",
+      "category": "fun",
+      "name": "小猪帮助",
+      "desc": "今天是什么小猪"
+    },
+    "DeerPipe": {
+      "plugin": "DeerPipe",
+      "category": "fun",
+      "name": "鹿帮助",
+      "desc": "每日记录 / 打卡统计"
+    },
+    "WhosLink": {
+      "plugin": "WhosLink",
+      "category": "fun",
+      "name": "whos帮助",
+      "desc": "链接验车 / 以图搜片"
+    }
+  },
+  "manual": [
+    {
+      "plugin": "AliceUID",
+      "category": "games",
+      "suffix": "帮助",
+      "desc": "妮姬 · 绑定/练度/角色图鉴"
+    },
+    {
+      "plugin": "PGRGachaSim",
+      "category": "games",
+      "suffix": "模拟抽卡帮助",
+      "desc": "战双 · 模拟抽卡/概率展示"
+    },
+    {
+      "plugin": "ScoreEcho",
+      "category": "games",
+      "suffix": "分析帮助",
+      "desc": "鸣潮 · 声骸OCR识别评分"
+    },
+    {
+      "plugin": "ShareMusic",
+      "category": "fun",
+      "suffix": "音乐帮助",
+      "desc": "点歌 / 搜歌 / 歌词卡"
+    },
+    {
+      "plugin": "RollPig",
+      "category": "fun",
+      "suffix": "小猪帮助",
+      "desc": "今天是什么小猪"
+    },
+    {
+      "plugin": "core_plugin_memes",
+      "category": "fun",
+      "suffix": "帮助",
+      "desc": "表情包制作 / 搜索"
+    },
+    {
+      "plugin": "XiaoAnBilling",
+      "category": "ai_tools",
+      "command": "小岸帮助",
+      "desc": "付费授权 / 领养续费"
+    }
+  ]
+}
